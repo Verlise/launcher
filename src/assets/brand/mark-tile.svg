@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-labelledby="vl-mark-tile-title">
+  <title id="vl-mark-tile-title">Verlise</title>
+  <defs>
+    <linearGradient id="vl-tile-front" x1="12" y1="8" x2="52" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#A7F3D0"/>
+      <stop offset="0.48" stop-color="#6EE7A8"/>
+      <stop offset="1" stop-color="#1C4A32"/>
+    </linearGradient>
+    <radialGradient id="vl-tile-glow" cx="46" cy="18" r="36" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1C4A32"/>
+      <stop offset="0.55" stop-color="#122E20"/>
+      <stop offset="1" stop-color="#0A0C0B"/>
+    </radialGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="#0A0C0B"/>
+  <rect width="64" height="64" rx="16" fill="url(#vl-tile-glow)"/>
+  <g transform="translate(6 6) scale(0.8125)">
+    <path d="M18.6 16.8 34.4 54.2 50.2 16.8h-6.4L34.4 42.6 24.8 16.8H18.6Z" fill="#122E20"/>
+    <path d="M16.2 13.2 32.8 52.4 49.4 13.2h-6.6L32.8 41.2 23.2 13.2H16.2Z" fill="#1C4A32"/>
+    <path d="M13.6 9.6 32 50.8 50.4 9.6h-6.8L32 39.6 20.4 9.6H13.6Z" fill="url(#vl-tile-front)"/>
+    <path d="M20.4 9.6 32 39.6 28.2 39.6 16.8 9.6h3.6Z" fill="#A7F3D0"/>
+  </g>
+</svg>

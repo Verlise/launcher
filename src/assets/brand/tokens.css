@@ -1,0 +1,71 @@
+:root {
+  --vl-chrome: #0A0C0B;
+  --vl-canvas: #0E110F;
+  --vl-sidebar: #111412;
+  --vl-card: #141916;
+  --vl-interactive: #1A201C;
+  --vl-border: rgba(255, 255, 255, 0.06);
+  --vl-border-hover: rgba(255, 255, 255, 0.11);
+  --vl-glow-deep: #122E20;
+  --vl-glow-mid: #1C4A32;
+  --vl-glow-fade: #111714;
+  --vl-mark: #6EE7A8;
+  --vl-mark-soft: #A7F3D0;
+  --vl-cta: #B794F6;
+  --vl-cta-hover: #C7ABFA;
+  --vl-cta-active: #A57DF2;
+  --vl-cta-ink: #0D0F0E;
+  --vl-success: #4ADE80;
+  --vl-warning: #FBBF24;
+  --vl-error: #F87171;
+  --vl-muted: #8B948E;
+  --vl-text: #F3F5F4;
+
+  --vl-font-ui: "Plus Jakarta Sans", sans-serif;
+  --vl-font-mono: "JetBrains Mono", monospace;
+
+  --vl-display: 40px;
+  --vl-display-line: 44px;
+  --vl-display-weight: 700;
+  --vl-display-tracking: -0.03em;
+
+  --vl-title: 28px;
+  --vl-title-line: 34px;
+  --vl-title-weight: 700;
+  --vl-title-tracking: -0.02em;
+
+  --vl-heading: 18px;
+  --vl-heading-line: 24px;
+  --vl-heading-weight: 600;
+
+  --vl-body: 14px;
+  --vl-body-line: 20px;
+  --vl-body-weight: 400;
+
+  --vl-label: 12px;
+  --vl-label-line: 16px;
+  --vl-label-weight: 600;
+  --vl-label-tracking: 0.08em;
+
+  --vl-mono: 12px;
+  --vl-mono-line: 18px;
+
+  --vl-space-1: 4px;
+  --vl-space-2: 8px;
+  --vl-space-3: 12px;
+  --vl-space-4: 16px;
+  --vl-space-5: 24px;
+  --vl-space-6: 32px;
+
+  --vl-radius-sm: 8px;
+  --vl-radius-md: 12px;
+  --vl-radius-lg: 16px;
+  --vl-radius-hero: 20px;
+  --vl-radius-pill: 999px;
+
+  --vl-sidebar-width: 230px;
+  --vl-titlebar-height: 40px;
+
+  --vl-focus-ring: 2px solid #B794F6;
+  --vl-focus-offset: 2px;
+}
